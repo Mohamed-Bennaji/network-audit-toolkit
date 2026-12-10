@@ -1,0 +1,7 @@
+metric,value
+sites,970
+cells,7590
+neighbor relations,70960
+total runtime (s),1.58
+area type agreement with planning zones,99.9%
+PCI reuse findings unrelated to injected changes,0

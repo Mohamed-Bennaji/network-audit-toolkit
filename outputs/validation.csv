@@ -1,0 +1,5 @@
+error_type,injected,detected,other_findings,detection_rate,findings_unrelated_to_injected_changes
+missing_cosite,120,120,0,1.0,0
+missing_first_tier,150,150,0,1.0,0
+pci_collision,20,20,5,1.0,0
+pci_confusion,20,20,50,1.0,0

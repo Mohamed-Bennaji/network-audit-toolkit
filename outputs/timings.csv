@@ -1,0 +1,8 @@
+step,seconds
+nearest_sites,0.006
+cosite,0.043
+pci_collision,0.015
+pci_confusion,0.736
+pci_reuse,0.464
+first_tier,0.31
+pci_root_cause,0.002

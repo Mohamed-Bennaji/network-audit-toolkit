@@ -1,0 +1,6 @@
+audit,findings,urban,suburban,rural
+Missing co-site relations,120,32,47,41
+Missing first-tier neighbors,150,42,63,45
+PCI collisions,25,14,8,3
+PCI confusions,70,57,9,4
+PCI reuse too close,34,23,8,3
